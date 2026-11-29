@@ -47,3 +47,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=joaovianaosorio&theme=tokyonight" alt="GitHub Streak" />
 </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=B39DDB&height=100&section=footer" width="100%" alt="Footer" />
+</p>

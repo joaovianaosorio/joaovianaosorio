@@ -52,7 +52,7 @@
 
 ### 📈 Atividade
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=joaovianaosorio&theme=react-dark)](https://github.com/joaovianaosorio)
+[![Activity Graph](https://github-readme-activity-graph-phi-blue.vercel.app/graph?username=joaovianaosorio&theme=react-dark)](https://github.com/joaovianaosorio)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=B39DDB&height=100&section=footer" width="100%" alt="Footer" />
